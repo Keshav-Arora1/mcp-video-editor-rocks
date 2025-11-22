@@ -1,0 +1,12 @@
+ultralytics
+transformers
+torch
+pillow
+ffmpeg-python
+numpy
+opencv-python-headless
+tqdm
+openai
+scipy
+ftfy
+regex
